@@ -1,6 +1,6 @@
 # sbk
 contoh 
-```html
+html
 <!DOCTYPE html>
 <html lang="id" class="dark">
 <head>
@@ -1474,4 +1474,3 @@ contoh
   </script>
 </body>
 </html>
-```
